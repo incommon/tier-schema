@@ -1,0 +1,5 @@
+References
+~~~~~~~~~~
+
+.External Links
+* Phil Sturgeon’s https://philsturgeon.uk/api/2018/04/13/openapi-and-json-schema-divergence-solved/[two-part article]
