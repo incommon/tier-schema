@@ -13,13 +13,13 @@ This document: https://github.internet2.edu/TIER/schema/edit/master/README.adoc
 
 Minimal Registry Person
 ^^^^^^^^^^^^^^^^^^^^^^^
-Starting Points: +
+Starting Points:
 ++++++++++++++++
 
 link:card.schema.json[] +
 link:card.schema.yml[] +
 link:gaborMinimalPersonSchema.yml[] +
- +
+
 References
 ++++++++++
 link:references.adoc[]
