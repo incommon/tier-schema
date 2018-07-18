@@ -13,4 +13,4 @@ https://github.internet2.edu/TIER/schema/edit/master/README.adoc
 
 Minimal Registry Person
 ^^^^^^^^^^^^^^^^^^^^^^^
-Starting point: link:[card.schema.json]
+Starting point: link:card.schema.json[]
