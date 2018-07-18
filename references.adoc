@@ -1,9 +1,7 @@
 References
 ~~~~~~~~~~
 .This Repository
-* link:Gabor's minimal person schema in YAML
-* Card schema in YAML from JSON examples
-
+*  link:README.adoc[]
 
 .External Links
 * https://spacetelescope.github.io/understanding-json-schema/UnderstandingJSONSchema.pdf[Understanding JSON Schema]; Good intro but somewhat dated: Refers to Draft 4, current is Draft 7
