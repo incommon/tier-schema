@@ -9,4 +9,4 @@ Editor: {Editor}, {Email} +
 Revision {Revision} +
 {Date}
 
-https://github.internet2.edu/TIER/schema/edit/master/README.md 
+https://github.internet2.edu/TIER/schema/edit/master/README.adoc 
