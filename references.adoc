@@ -3,5 +3,7 @@ References
 
 .External Links
 * Phil Sturgeon’s https://philsturgeon.uk/api/2018/04/13/openapi-and-json-schema-divergence-solved/[two-part article] on 
-the convergence between JSON Schema and OAI 3
+the convergence between http://json-schema.org/[JSON Schema] and https://www.openapis.org/[OAI 3]
+*Swagger Editor
+*SWAGGERhub A good place to work collaboratively on schema; take the rendered server-side javacript and remove the Swagger branding
 * Community-maintained https://github.com/OpenAPITools/openapi-generator/releases/tag/v3.0.0[Codegen packages] for OAI 3 API specifications; On Twitter as https://twitter.com/oas_generator[]
