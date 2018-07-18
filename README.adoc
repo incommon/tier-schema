@@ -16,4 +16,5 @@ Minimal Registry Person
 Starting Points: +
 link:card.schema.json[] +
 link:card.schema.yml[] +
+link:
 link:references.adoc[]
