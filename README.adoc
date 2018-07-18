@@ -15,4 +15,4 @@ Minimal Registry Person
 ^^^^^^^^^^^^^^^^^^^^^^^
 Starting Points: +
 link:card.schema.json[] +
-link:...
+link:references.adoc[]
