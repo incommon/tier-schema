@@ -1,7 +1,7 @@
 Internet2 Trust and Identity Schema
 ===================================
 :Editor:    Keith Hazelton
-:Email:     khazelton@metazome.info
+:Email:     hazelton@internet2.edu
 :Date:      2018-07-18
 :Revision:  01
 
