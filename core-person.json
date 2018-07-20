@@ -5,100 +5,24 @@
   "type": "object",
   "required": [ "name", "email" ],
   "properties": {
-    "fn": {
-      "description": "Formatted Name",
-      "type": "string"
+    "name": {
+      "$ref": "#/components/schemas/name"
     },
-    "name" : {
-    "type" : "array",
-    "items" : {
-        "$ref" : "#/components/schemas/name"
-        }
+    "userName": {
+      "$ref": "#/components/schemas/userName"
     },
-    "familyName": {
-      "type": "string"
+    "institutionalId": {
+      "$ref": "#/components/schemas/institutionalId"
     },
-    "givenName": {
-      "type": "string"
-    },
-    "additionalName": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    },
-    "honorificPrefix": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    },
-    "honorificSuffix": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    },
-    "nickname": {
-      "type": "string"
-    },
-    "url": {
-      "type": "string"
+    "birthDate": {
+      "$ref": "#/components/schemas/birthDate"
     },
     "email": {
-      "type": "object",
-      "properties": {
-        "type": {
-          "type": "string"
-        },
-        "value": {
-          "type": "string"
-        }
-      }
+      "$ref": "#/components/schemas/email"
     },
-    "tel": {
-      "type": "object",
-      "properties": {
-        "type": {
-          "type": "string"
-        },
-        "value": {
-          "type": "string"
-        }
-      }
+    "phoneNumber": {
+      "$ref": "#/components/schemas/phoneNumber"
     },
-    "tz": {
-      "type": "string"
-    },
-    "photo": {
-      "type": "string"
-    },
-    "logo": {
-      "type": "string"
-    },
-    "sound": {
-      "type": "string"
-    },
-    "bday": {
-      "type": "string"
-    },
-    "title": {
-      "type": "string"
-    },
-    "role": {
-      "type": "string"
-    },
-    "org": {
-      "type": "object",
-      "properties": {
-        "organizationName": {
-          "type": "string"
-        },
-        "organizationUnit": {
-          "type": "string"
-        }
-      }
-    }
   },
   "components":
   {
@@ -123,6 +47,9 @@
             "type": "string"
           }
       },
+      "userName": {
+        "type": "string"
+      },
       "institutionalId": {
         "type": "string"
       },
@@ -146,11 +73,6 @@
               },
           "phoneType": {
             "type": "string"
-              },
-      "required": [
-          "familyName"
-              ]
+              }
+      }
     }
-  }
-}
-}
