@@ -14,6 +14,8 @@ Editor: {Editor}, {Email}
 
 Minimal Registry Person
 ^^^^^^^^^^^^^^^^^^^^^^^
+link:issues.adoc[Current Issues]
+++++++++++++++
 Starting Points:
 ++++++++++++++++
 
