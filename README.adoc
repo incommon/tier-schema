@@ -7,7 +7,7 @@ Internet2 Trust and Identity Schema
 :Editor:    Keith Hazelton
 :Email:     hazelton@internet2.edu
 
-[]
+[NOTE]
 ====
 Revision: {Revision} +
 {Date} +
