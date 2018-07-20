@@ -1,18 +1,18 @@
 {
-  "$id": "https://example.com/address.schema.json",
+  "$id": "https://github.internet2.edu/TIER/schema/edit/master/core-person.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "description": "A representation of a person, company, organization, or place",
+  "description": "A core representation of a person",
   "type": "object",
-  "required": [ "familyName", "givenName" ],
+  "required": [ "name", "email" ],
   "properties": {
     "fn": {
       "description": "Formatted Name",
       "type": "string"
     },
-    "inspections" : {
+    "name" : {
     "type" : "array",
     "items" : {
-        "$ref" : "#/definitions/inspection"
+        "$ref" : "#/definitions/schema/name"
         }
     },
     "familyName": {
@@ -100,6 +100,25 @@
           "type": "string"
         }
       }
+    }
+  },
+  "components": 
+  {
+    "schemas": 
+    {
+      name: {
+        "type": "object",
+        "properties": {
+          "lastName": {
+            "type": "string"
+          },
+          "nameType": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "lastName"
+              ]
     }
   }
 }
