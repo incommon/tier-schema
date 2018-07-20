@@ -107,15 +107,48 @@
       "name": {
         "type": "object",
         "properties": {
-          "lastName": {
+          "familyName": {
+            "type": "string"
+          },
+          "firstName": {
+            "type": "string"
+          },
+          "middleName": {
+            "type": "string"
+          },
+          "familyName": {
             "type": "string"
           },
           "nameType": {
             "type": "string"
           }
-        },
-        "required": [
-          "lastName"
+      },
+      "institutionalId": {
+        "type": "string"
+      },
+      "birthDate": {
+        "type": "string"
+      },
+      "email": {
+        "type": "object",
+        "properties": {
+          "emailAddress": {
+            "type": "string"
+          },
+          "emailType": {
+            "type": "string"
+          },
+      "phone": {
+        "type": "object",
+        "properties": {
+          "phoneNumber": {
+            "type": "string"
+              },
+          "phoneType": {
+            "type": "string"
+              },
+      "required": [
+          "familyName"
               ]
     }
   }
