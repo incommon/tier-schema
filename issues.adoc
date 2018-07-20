@@ -1,6 +1,6 @@
 Current Issues
 --------------
-- [line-through]#Finish core-person in JSON Schema# +
+- [done] Finish core-person in JSON Schema# +
 the rest
 of the detail
 
