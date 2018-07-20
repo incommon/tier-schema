@@ -21,10 +21,10 @@ Minimal Registry Person
 - Starting Points:
 ++++++++++++++++++
 
--- link:card.schema.json[] +
--- link:card.schema.yml[] +
--- link:gaborMinimalPersonSchema.yml[] +
--- link:core-person.json[] +
+++ link:card.schema.json[] +
+++ link:card.schema.yml[] +
+++ link:gaborMinimalPersonSchema.yml[] +
+++ link:core-person.json[] +
 
 - link:references.adoc[References]
 ++++++++++++++++++++++++++++++++++
