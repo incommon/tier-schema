@@ -9,6 +9,12 @@
       "description": "Formatted Name",
       "type": "string"
     },
+    "inspections" : {
+    "type" : "array",
+    "items" : {
+        "$ref" : "#/definitions/inspection"
+        }
+    },
     "familyName": {
       "type": "string"
     },
