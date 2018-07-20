@@ -26,6 +26,6 @@ Minimal Registry Person
  * link:gaborMinimalPersonSchema.yml[]
  * link:core-person.json[]
 
-link:references.adoc[References]
-++++++++++++++++++++++++++++++++
+- link:references.adoc[References]
+++++++++++++++++++++++++++++++++++
                  
