@@ -24,6 +24,7 @@ Editor: {Editor}, {Email}
  * link:card.schema.json[]
  * link:card.schema.yml[]
  * link:gaborMinimalPersonSchema.yml[]
- * link:core-person.json[]
+
+=== link:core-person.json[Draft Core Person Schema (minimal registry person)]
 
 === link:references.adoc[References]
