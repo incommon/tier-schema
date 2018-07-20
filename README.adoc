@@ -1,15 +1,16 @@
 Internet2 Trust and Identity Schema
 ===================================
-:Editor:    Keith Hazelton
 :Email:     hazelton@internet2.edu
 :Date:      2018-07-18
 :Revision:  01
 :SelfLink:  https://github.internet2.edu/TIER/schema/edit/master/README.adoc
+:Editor:    Keith Hazelton
+:Email:     hazelton@internet2.edu
 
-Editor: {Editor}, {Email} +
 Revision: {Revision} +
 {Date} +
-Self-link: {SelfLink}
+Self-link: {SelfLink} +
+Editor: {Editor}, {Email}
 
 Minimal Registry Person
 ^^^^^^^^^^^^^^^^^^^^^^^
