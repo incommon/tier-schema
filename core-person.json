@@ -22,7 +22,7 @@
     },
     "phoneNumber": {
       "$ref": "#/components/schemas/phoneNumber"
-    },
+    }
   },
   "components":
   {
