@@ -1,0 +1,13 @@
+{
+"name": {
+ "lastName": "Jansen",
+ "firstName": "Jo"
+ },
+"birthDate": "1955-12-10",
+"username": "jjansem",
+"institutionalId": "34-546877",
+"email": {
+ "emailAddress": "jjanseng@oo.edu",
+ "emailType": "primary"
+ }
+}
