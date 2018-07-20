@@ -4,7 +4,7 @@ Current Issues
 the rest
 of the detail
 
-- Validate example json data against core-person +
+- [done] Validate example json data against core-person +
 this is how we'll know if we're on track
 
 - Cross-check against OAI 3 syntax +
