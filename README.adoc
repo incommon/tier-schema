@@ -16,10 +16,10 @@ Minimal Registry Person
 ^^^^^^^^^^^^^^^^^^^^^^^
 
 - link:issues.adoc[Current Issues]
-++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++
 
 - Starting Points:
-++++++++++++++++
+++++++++++++++++++
 
 link:card.schema.json[] +
 link:card.schema.yml[] +
@@ -27,5 +27,5 @@ link:gaborMinimalPersonSchema.yml[] +
 link:core-person.json[] +
 
 - link:references.adoc[References]
-++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++
                  
