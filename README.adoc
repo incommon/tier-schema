@@ -26,7 +26,6 @@ link:card.schema.yml[] +
 link:gaborMinimalPersonSchema.yml[] +
 link:core-person.json[] +
 
-References
-++++++++++
-link:references.adoc[]
+link:references.adoc[References
++++++++++++++++++++++++++++++++
                  
