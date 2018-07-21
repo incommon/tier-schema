@@ -26,6 +26,7 @@ Editor: {Editor}, {Email}
  * link:schema/gaborMinimalPersonSchema.yml[]
 
 === link:schema/core-person.json[Draft Core Person Schema (minimal registry person)]
+ * link:schema/tools.adoc[Schema Tools]
  * Valid example person representations
  ** link:data/person1.json[]
  ** link:data/person2.json[]
