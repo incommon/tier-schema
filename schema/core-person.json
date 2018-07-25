@@ -14,6 +14,10 @@
     "institutionalId": {
       "$ref": "#/components/schemas/institutionalId"
     },
+    "identifier": {
+      "$ref": "#/components/schemas/identifier"
+    },
+
     "birthDate": {
       "$ref": "#/components/schemas/birthDate"
     },
@@ -40,9 +44,6 @@
           "middleName": {
             "type": "string"
           },
-          "familyName": {
-            "type": "string"
-          },
           "nameType": {
             "type": "string"
           }
@@ -53,6 +54,17 @@
       },
       "institutionalId": {
         "type": "string"
+      },
+      "identifier": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        }
       },
       "birthDate": {
         "type": "string"
