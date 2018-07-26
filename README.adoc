@@ -15,20 +15,20 @@ Self-link: {SelfLink} +
 Editor: {Editor}, {Email}
 ====
 
-= Minimal Registry Person
+== Minimal Registry Person
 
-=== link:issues.adoc[Current Issues]
+==== link:issues.adoc[Current Issues]
 
-=== Starting Points:
+==== Starting Points:
 
  * link:schema/card.schema.json[]
  * link:schema/card.schema.yml[]
  * link:schema/gaborMinimalPersonSchema.yml[]
 
-=== link:schema/core-person.json[Draft Core Person Schema (minimal registry person)]
+==== link:schema/core-person.json[Draft Core Person Schema (minimal registry person)]
  * link:schema/tools.adoc[Schema Tools]
  * Valid example person representations
  ** link:data/person1.json[]
  ** link:data/person2.json[]
 
-=== link:references.adoc[References]
+==== link:references.adoc[References]
