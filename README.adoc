@@ -15,7 +15,7 @@ Self-link: {SelfLink} +
 Editor: {Editor}, {Email}
 ====
 
-== Minimal Registry Person
+= Minimal Registry Person
 
 === link:issues.adoc[Current Issues]
 
