@@ -1,5 +1,5 @@
 References
-~~~~~~~~~~
+====
 .This Repository
 *  link:README.adoc[] 
 *  link:attributes/attributeClasses.adoc[Attribute Classes that can be used to categorize individual attributes] 
