@@ -44,7 +44,7 @@
           "familyName": {
             "type": "string"
           },
-          "firstName": {
+          "givenName": {
             "type": "string"
           },
           "middleName": {
