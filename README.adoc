@@ -32,3 +32,9 @@ Editor: {Editor}, {Email}
  ** link:data/person2.json[]
 
 ==== link:references.adoc[References]
+
+==== Starting Points:
+
+ * link:schema/card.schema.json[]
+ * link:schema/card.schema.yml[]
+ * link:schema/gaborMinimalPersonSchema.yml[]
