@@ -19,12 +19,6 @@ Editor: {Editor}, {Email}
 
 ==== link:issues.adoc[Current Issues]
 
-==== Starting Points:
-
- * link:schema/card.schema.json[]
- * link:schema/card.schema.yml[]
- * link:schema/gaborMinimalPersonSchema.yml[]
-
 ==== link:schema/core-person.json[Draft Core Person Schema (minimal registry person)]
  * link:schema/tools.adoc[Schema Tools]
  * Valid example person representations
