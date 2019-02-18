@@ -46,7 +46,12 @@
             "sourcedId": {
                 "type": "array",
                 "items": {
-                    "id": {"type": "string"}
+                    "type": "object",
+                    "properties": {
+                        "source": {"type": "string"},
+                        "id": {"type": "string"}
+                    }
+
                 }
             },
             "birthDate": {"type": "string"},
