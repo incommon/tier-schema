@@ -15,9 +15,9 @@ Self-link: {SelfLink} +
 Editor: {Editor}, {Email}
 ====
 
-== Minimal Registry Person
+==== Person Schema
 
-Draft Core Person Schema (minimal registry person) link:schema/core-person.json[(json)] +
+Draft Core Person Schema (TAP minimal registry person) link:schema/core-person.json[(json)] +
 Latest JSON Schema Specification link:https://json-schema.org/specification.html[(html)] +
 Schema Tools link:schema/tools.adoc[(adoc)] +
 Valid example person representations +
