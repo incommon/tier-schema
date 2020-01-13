@@ -20,16 +20,18 @@ Editor: {Editor}, {Email}
 ==== link:issues.adoc[Current Issues]
 
 ==== link:schema/core-person.json[Draft Core Person Schema (minimal registry person)]
- * link:https://json-schema.org/specification.html[JSON Schema Specification]
- * link:schema/tools.adoc[Schema Tools]
- * Valid example person representations
- ** link:data/person1.json[]
- ** link:data/person2.json[]
+link:https://json-schema.org/specification.html[JSON Schema Specification] +
+link:schema/tools.adoc[Schema Tools] +
+Valid example person representations +
+ link:data/person1.json[] +
+ link:data/person2.json[]
 
 ==== link:references.adoc[References]
 
 ==== Starting Points:
 
- * link:schema/card.schema.json[]
- * link:schema/card.schema.yml[]
- * link:schema/gaborMinimalPersonSchema.yml[]
+link:schema/card.schema.json[] +
+link:schema/card.schema.yml[] +
+link:schema/gaborMinimalPersonSchema.yml[] +
+link:issues.adoc[Current Issues]
+
