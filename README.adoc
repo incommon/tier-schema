@@ -17,16 +17,14 @@ Editor: {Editor}, {Email}
 
 == Minimal Registry Person
 
-==== link:issues.adoc[Current Issues]
-
-==== link:schema/core-person.json[Draft Core Person Schema (minimal registry person)]
-link:https://json-schema.org/specification.html[JSON Schema Specification] +
-link:schema/tools.adoc[Schema Tools] +
+==== Draft Core Person Schema (minimal registry person) link:schema/core-person.json[+] +
+JSON Schema Specification link:https://json-schema.org/specification.html[+] +
+Schema Tools link:schema/tools.adoc[+] +
 Valid example person representations +
  link:data/person1.json[] +
  link:data/person2.json[]
 
-==== link:references.adoc[References]
+==== References link:references.adoc[+]
 
 ==== Starting Points:
 
