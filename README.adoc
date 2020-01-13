@@ -18,6 +18,7 @@ Editor: {Editor}, {Email}
 == Minimal Registry Person
 
 ==== Draft Core Person Schema (minimal registry person) link:schema/core-person.json[+]
+
 JSON Schema Specification link:https://json-schema.org/specification.html[(+)] +
 Schema Tools link:schema/tools.adoc[(+)] +
 Valid example person representations +
