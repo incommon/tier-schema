@@ -24,7 +24,7 @@ Valid example person representations +
  link:data/person1.json[( person1)] +
  link:data/person2.json[( person2)]
 
-==== References link:references.adoc[+]
+==== References link:references.adoc[(adoc)]
 
 ==== Starting Points:
 
