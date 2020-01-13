@@ -1,8 +1,8 @@
 = Internet2 Trust and Identity Schema
 
 :Email:     hazelton@internet2.edu
-:Date:      2018-07-18
-:Revision:  01
+:Date:      2020-01-14
+:Revision:  02
 :SelfLink:  https://github.internet2.edu/TIER/schema
 :Editor:    Keith Hazelton
 :Email:     hazelton@internet2.edu
@@ -20,6 +20,7 @@ Editor: {Editor}, {Email}
 ==== link:issues.adoc[Current Issues]
 
 ==== link:schema/core-person.json[Draft Core Person Schema (minimal registry person)]
+ * link:https://json-schema.org/specification.html[JSON Schema Specification]
  * link:schema/tools.adoc[Schema Tools]
  * Valid example person representations
  ** link:data/person1.json[]
