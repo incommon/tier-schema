@@ -13,7 +13,7 @@
         "iam-id": {"$ref": "#/components/schemas/iam-id"},
         "prior-id": {"$ref": "#/components/schemas/prior-id"},
         "sor-id": {"$ref": "#/components/schemas/sor-id"},
-        "sub-id": {"$ref": "#/components/schemas/sub-id"
+        "sub-id": {"$ref": "#/components/schemas/sub-id"},
         "birthDate": {"$ref": "#/components/schemas/birthDate"},
         "email": {"$ref": "#/components/schemas/email"},
         "phone": {"$ref": "#/components/schemas/phone"},
