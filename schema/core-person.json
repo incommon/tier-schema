@@ -53,7 +53,6 @@
                 "items": {
                     "type": "object",
                     "description": "required(?) Same as identifier/enterprise in Core Attribute Specification. Where identifier crosswalk is mapped in midPoint",
-                    
                     "properties": {
                         "source": {"type": "string"},
                         "id": {"type": "string"}
