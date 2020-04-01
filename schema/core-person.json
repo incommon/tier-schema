@@ -61,7 +61,7 @@
                 
             "subj-id": {
                 "type": "string",
-                 "description": "Identifier used in federated scenarios, now SAML identifier profile 'subject-id'",
+                 "description": "Identifier used in federated scenarios, can carry values of SAML identifier profile 'subject-id'",
              },
                 
             "birthDate": {
