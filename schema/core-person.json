@@ -41,8 +41,9 @@
                 "description": "same as identifier/enterprise in Core Attribute Specification; created on inbound mapping(?)"
             },
             
-            "prior-id": {
+            "prior-id": 
                 "type": "array",
+                "description": "same as identifier/enterprise in Core Attribute Specification; created on inbound mapping(?)",
                 "items": {
                     "id": {"type": "string"}
                 }
