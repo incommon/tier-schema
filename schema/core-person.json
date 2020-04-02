@@ -3,10 +3,6 @@
     "title": "Minimal Registry Person Schema from Internet2 T&I",
     "description": "Minimal Registry Person Schema from Internet2 T&I",
     "type": "object",
-    "required": [
-        "name",
-        "email"
-    ],
     "properties": {
         "name": {"$ref": "#/components/schemas/name"},
         "logon-id": {"$ref": "#/components/schemas/logon-id"},
@@ -94,6 +90,10 @@
             "personalPronoun": {
                 "type": "string",
                 "description": "Preferred personal pronoun"}
-        }
+        },
+     "required": [
+        "name",
+        "email"
+     ],
     }
 }
