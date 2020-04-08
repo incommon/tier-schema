@@ -2,7 +2,7 @@
 
 :Email:     hazelton@internet2.edu
 :Date:      2020-01-14
-:Revision:  02
+:Revision:  03
 :SelfLink:  https://github.internet2.edu/TIER/schema
 :Editor:    Keith Hazelton
 :Email:     hazelton@internet2.edu
@@ -18,6 +18,9 @@ Editor: {Editor}, {Email}
 ==== Person Schema
 
 Draft Core Person Schema (TAP minimal registry person) link:schema/minimalRegistryPerson.json[(json)] +
+===== Colorado School of Mines Banner-derived Person Schema and examples
+link:schema/bannerSoMattributes.json[(json)]
+
 Latest JSON Schema Specification link:https://json-schema.org/specification.html[(html)] +
 Schema Tools link:schema/tools.adoc[(adoc)] +
 Valid example person representations +
