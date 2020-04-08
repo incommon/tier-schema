@@ -19,7 +19,7 @@ Editor: {Editor}, {Email}
 
 Draft Core Person Schema (TAP minimal registry person) link:schema/minimalRegistryPerson.json[(json)] 
 
-===== Colorado School of Mines Banner-derived Person Schema and examples
+==== Colorado School of Mines Banner-derived Person Schema and examples
 
 Example Banner Person Data Example in SPML link:schema/bannerSchema.adoc[(adoc)] +
 Example Banner Person Data Example simplified link:schema/bannerSoMattributes.adoc[(adoc)] +
