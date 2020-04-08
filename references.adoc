@@ -7,6 +7,7 @@ This Repository
 
 External Links
 =====
+* https://json-schema.org/[Latest JSON Schema Specification link]
 * https://spacetelescope.github.io/understanding-json-schema/UnderstandingJSONSchema.pdf[Understanding JSON Schema]; Good intro but somewhat dated: Refers to Draft 4, current is Draft 7
 * Phil Sturgeon’s https://philsturgeon.uk/api/2018/04/13/openapi-and-json-schema-divergence-solved/[two-part article] on 
 the convergence between http://json-schema.org/[JSON Schema] and https://www.openapis.org/[OAI 3]
