@@ -18,4 +18,3 @@ the convergence between http://json-schema.org/[JSON Schema] and https://www.ope
 * link:schema/card.schema.json[] 
 * link:schema/card.schema.yml[] 
 * link:schema/gaborMinimalPersonSchema.yml[] +
-* link:issues.adoc[Current Issues]
