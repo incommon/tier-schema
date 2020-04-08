@@ -29,10 +29,6 @@ Example Banner Person Data Example in yaml link:schema/bannerSoMattributes.yaml[
 Example Banner Person Data Example in json link:schema/bannerSoMattributes.json[(json)] +
 Derived JSON Schema for Banner Person Instances link:schema/bannerSoMjsonSchema.json[(json)]
 
-Latest JSON Schema Specification link:https://json-schema.org/specification.html[(html)] +
-Schema Tools link:schema/tools.adoc[(adoc)] +
-
-
 ==== References link:references.adoc[(adoc)]
 
 ==== Issues link:schema/issues.adoc[(adoc)]
