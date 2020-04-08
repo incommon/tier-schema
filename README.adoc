@@ -31,6 +31,6 @@ Derived JSON Schema for Banner Person Instances link:schema/bannerSoMjsonSchema.
 
 ==== References link:references.adoc[(adoc)]
 
-==== Issues link:schema/issues.adoc[(adoc)]
+==== Issues link:issues.adoc[(adoc)]
 
 
