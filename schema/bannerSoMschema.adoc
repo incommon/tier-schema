@@ -51,8 +51,8 @@ This is Banner SPML for an accepted student
 </InstitutionRoles>
 
 <Extension>
-<Attribute>
 
+<Attribute>
 <name>CWID</name>
 <value>1075463499</value>
 </Attribute>
