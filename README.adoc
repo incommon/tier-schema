@@ -17,7 +17,7 @@ Editor: {Editor}, {Email}
 
 ==== Person Schema
 
-Draft Core Person Schema (TAP minimal registry person) link:schema/minimalRegistryPerson.json[(json)] +
+Draft Minimal Registry Person Schema from InCommon Trusted Access Platform link:schema/minimalRegistryPerson.json[(json)] +
 SOR-Registry Core Person Schema link:https://spaces.at.internet2.edu/display/cifer/SOR-Registry+Core+Schema+Specification[(wiki)]
 
 
