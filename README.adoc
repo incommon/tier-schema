@@ -1,8 +1,8 @@
 = Internet2 Trust and Identity Schema
 
 :Email:     hazelton@internet2.edu
-:Date:      2020-01-14
-:Revision:  03
+:Date:      2020-04-08
+:Revision:  04
 :SelfLink:  https://github.internet2.edu/TIER/schema
 :Editor:    Keith Hazelton
 :Email:     hazelton@internet2.edu
@@ -35,10 +35,4 @@ Valid example person representations +
 
 ==== References link:references.adoc[(adoc)]
 
-==== Starting Points:
-
-link:schema/card.schema.json[] +
-link:schema/card.schema.yml[] +
-link:schema/gaborMinimalPersonSchema.yml[] +
-link:issues.adoc[Current Issues]
-
+==== Issues link:schema/issues.adoc
