@@ -35,4 +35,4 @@ Valid example person representations +
 
 ==== References link:references.adoc[(adoc)]
 
-==== Issues link:schema/issues.adoc
+==== Issues link:schema/issues.adoc[(adoc)]
