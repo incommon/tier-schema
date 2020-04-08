@@ -17,9 +17,15 @@ Editor: {Editor}, {Email}
 
 ==== Person Schema
 
-Draft Core Person Schema (TAP minimal registry person) link:schema/minimalRegistryPerson.json[(json)] +
+Draft Core Person Schema (TAP minimal registry person) link:schema/minimalRegistryPerson.json[(json)] 
+
 ===== Colorado School of Mines Banner-derived Person Schema and examples
-link:schema/bannerSoMattributes.json[(json)]
+
+Example Banner Person Data Example in SPML link:schema/bannerSchema.adoc[(adoc)] +
+Example Banner Person Data Example simplified link:schema/bannerSoMattributes.adoc[(adoc)] +
+Example Banner Person Data Example in yaml link:schema/bannerSoMattributes.yaml[(yaml)] +
+Example Banner Person Data Example in json link:schema/bannerSoMattributes.json[(json)] +
+Derived JSON Schema for Banner Person Instances link:schema/bannerSoMjsonSchema.json[(json)]
 
 Latest JSON Schema Specification link:https://json-schema.org/specification.html[(html)] +
 Schema Tools link:schema/tools.adoc[(adoc)] +
